@@ -16,7 +16,7 @@ export default {
   name: 'Baren vid bältets ände',
 
   // Today's special. Empty for now: write something between the quotes.
-  specialOfTheDay: '',
+  specialOfTheDay: 'Blue Giant',
 
   // One line per row on the sign: days, then time.
   openingHours: [
