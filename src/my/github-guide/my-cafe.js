@@ -27,6 +27,11 @@ export default {
 
   // The menu board. Copy a { ... } block to add a dish.
   menu: [
+        {
+      name: 'Nygammalt kaffe',
+      description: 'Bryggt i går, serverat nyss. Lagom hett.',
+      price: '-44 minuter',
+    },
     {
       name: 'Gårdagens morgonkaffe',
       description: 'Bryggt i morgon, serverat i går. Lagom varmt.',
