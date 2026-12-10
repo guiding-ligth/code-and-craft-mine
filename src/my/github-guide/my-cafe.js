@@ -16,7 +16,7 @@ export default {
   name: 'Kafé Paradox',
 
   // Today's special. Empty for now: write something between the quotes.
-  specialOfTheDay: 'Flygande Jakob',
+  specialOfTheDay: 'paj',
 
   // One line per row on the sign: days, then time.
   openingHours: [
